@@ -1,0 +1,71 @@
+body{
+    background-color: rgb(249, 232, 197);
+    font-family: Arial, Helvetica, sans-serif;
+    display:flex; 
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+
+}
+
+/*الصندوق الكبير */
+.main-container{
+    background-color: rgb(253, 255, 183);
+    padding: 20px ;
+    border-radius: 5px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+
+/*الالوان */
+.toolbar{
+    margin-bottom: 20px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+}
+
+/*ازرار الالوان */
+.color-btn{
+    width: 30px;
+    height: 30px;
+    border-radius: 20%;
+    border: 2px solid #ddd;
+    transition: transform 0.2s;
+
+}
+
+.color-btn:hover{
+    transform: scale(1.5);
+
+}
+
+.color-btn.active {
+    border-color: #333;
+    transform: scale(1.1);
+
+}
+
+/*زر المسح */
+#clearBtn{
+    padding: 8px 18px ;
+    background-color: gray;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#paintCanvas{
+    background-color: #ffffff;
+    border: 2px solid#ddd;
+    border-radius: 8px;
+    cursor: crosshair;
+    width: 600px;
+    height: 400px;
+
+}
